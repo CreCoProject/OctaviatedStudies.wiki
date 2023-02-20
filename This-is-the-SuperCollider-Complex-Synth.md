@@ -146,6 +146,33 @@ https://www.youtube.com/watch?v=ve36POFQ23A
 
 https://volkerlankow.bandcamp.com/album/clouds-of-sustained-sounds
 
-History of Tape-Music
-Octave in Music
-Sounds controlled by Sounds 
+## History of Musique Concrete
+https://www.britannica.com/art/musique-concrete
+
+https://www.yoursoundmatters.com/musiqueconcrete1/
+
+https://tidal.com/magazine/article/musique-concrete/1-78792
+
+https://www.musicradar.com/news/everything-you-need-to-know-about-musique-concrete
+
+https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=1771&context=etd
+
+## Octave in Music
+https://en.wikipedia.org/wiki/Octave
+
+https://www.sixmonthsrebellion.com/en/blog/posts/music-theory-breakdown-notes-keys-octaves
+
+https://music.stackexchange.com/questions/69410/what-is-an-octave
+
+https://www.losangelesmusicteachers.com/blog/what-is-an-octave-in-music
+
+## Sounds controlled by Sounds 
+https://asa.scitation.org/journal/sou
+
+https://rogueamoeba.com/soundsource/
+
+http://gecnilokheri.ac.in/GPContent/Basics%20of%20Analog%20Communication.pdf
+
+https://iopscience.iop.org/article/10.1088/1742-6596/61/1/188/pdf
+
+https://pubmed.ncbi.nlm.nih.gov/681623/
