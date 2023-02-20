@@ -69,11 +69,61 @@ https://h2g2.com/edited_entry/A3224936
 
 https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf
 
-Tape Music
-Playback Speeds
-Sound-Files
-Double and halve Speed
-Double and Halve Speed in Music
+## Tape Music
+https://en.wikipedia.org/wiki/Electroacoustic_music#Tape_music
+
+https://en.wikipedia.org/wiki/Musique_concr%C3%A8te
+
+https://inagrm.com/fr
+
+https://www.allmusic.com/style/ma0000012319
+
+https://www.britannica.com/art/tape-music
+
+## Playback Speeds
+https://www.howtogeek.com/702364/how-to-speed-up-youtubes-playback-speed-or-slow-it-down/
+
+https://support.thinkific.com/hc/en-us/articles/360048036813-Video-Playback-Speeds
+
+https://support.google.com/youtube/answer/7509567?hl=en&co=GENIE.Platform%3DAndroid
+
+https://audiotrimmer.com/audio-speed-changer/
+
+https://www.audiospeedchanger.com/
+
+## Sound-Files
+https://en.wikipedia.org/wiki/Audio_file_format
+
+https://www.easytechjunkie.com/what-are-audio-files.htm
+
+https://www.gema.de/en/help/help-topics-for-creators/works-repertoire/soundfiles/what-is-a-soundfile
+
+https://www.collinsdictionary.com/dictionary/english/sound-file
+
+https://www.solvusoft.com/en/file-extensions/type/audio-files
+
+## Double and halve Speed
+https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwilpcO19qP9AhWLVfEDHYtvBCMQFnoECCIQAQ&url=https%3A%2F%2Fwww.versobooks.com%2Fbooks%2F4144-different-speeds-same-furies&usg=AOvVaw2s7hCAXB1yQdvgwzPMe9ia
+
+https://en.wikipedia.org/wiki/Speed
+
+https://www.atiseminars.org/store/products/different-speeds-and-different-needs
+
+https://www.blazkos.com/different-speeds-life/
+
+https://www.toppr.com/ask/question/john-runs-at-different-speeds-as-part-of-his-training-program-the-graph-shows-his/
+
+## Double and Halve Speed in Music
+https://music.arts.uci.edu/dobrian/maxcookbook/half-speed-and-double-speed
+
+https://www.reddit.com/r/DnD/comments/eacm5s/double_half_speed/
+
+https://en.wikipedia.org/wiki/Half-time_(music)
+
+http://www.drummerworld.com/Videos/jeffporcarorosanna.html
+
+https://music.stackexchange.com/questions/14122/when-transcribing-a-song-and-the-speed-doubles-or-halves-is-it-best-to-change-t
+
 Pitch
 Pitch Scala
 Samplers and Pitch
