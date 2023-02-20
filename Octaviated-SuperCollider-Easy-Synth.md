@@ -13,3 +13,17 @@ Files with a random Set of Speeds. All this Speeds
 are double or halve Speeds of another. So the Element
 of the Octave comes here in play. The Speed also means
 a Double or halve of resulting Pitch.
+
+Synthesizers
+Samplers
+Octave Interval of Music
+Octave in Signal Processing
+Tape Recorders
+Tape Music
+Playback Speeds
+Sound-Files
+Double and halve Speed
+Double and Halve Speed in Music
+Pitch
+Pitch Skala
+Samplers and Pitch
