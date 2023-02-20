@@ -124,6 +124,35 @@ http://www.drummerworld.com/Videos/jeffporcarorosanna.html
 
 https://music.stackexchange.com/questions/14122/when-transcribing-a-song-and-the-speed-doubles-or-halves-is-it-best-to-change-t
 
-Pitch
-Pitch Scala
-Samplers and Pitch
+## Pitch
+https://www.britannica.com/art/pitch-music
+
+https://en.wikipedia.org/wiki/Pitch_(music)
+
+https://www.physicsclassroom.com/class/sound/Lesson-2/Pitch-and-Frequency
+
+https://www.inspiritvr.com/general-physics/sound/frequency-and-pitch-of-sound-study-guide
+
+https://www.twinkl.de/teaching-wiki/pitch
+
+## Pitch Scala
+https://en.wikipedia.org/wiki/Scale_(music)
+
+https://tones.wolfram.com/generate/GbgxLl3W1D1p54UNkk2MQtQijFlyyENp
+
+https://8.brm.sk/Scales_Chords.pdf
+
+http://www.lucytune.com/new_to_lt/pitch_05.html
+
+https://www.youtube.com/watch?v=lsapaauFoUQ
+
+## Samplers and Pitch
+https://www.simonv.com/tutorials/quality.php
+
+https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_pitchtempo.htm
+
+https://gearspace.com/board/rap-hip-hop-engineering-and-production/678869-hardware-sampler-best-pitch.html
+
+https://forum.ableton.com/viewtopic.php?t=131312
+
+https://www.native-instruments.com/forum/threads/pitching-up-or-down-samples-issue.270744/
