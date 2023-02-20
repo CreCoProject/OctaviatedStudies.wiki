@@ -48,10 +48,50 @@ https://brightstarmusical.com/what-is-a-musical-study-piece-called/
 
 https://homework.study.com/explanation/what-is-study-of-music-called.html
 
-Whats a Experiment
-Whats a Musical Experiment
-Sound-Effects
-Playback Speeds
+## Whats a Experiment
+https://en.wikipedia.org/wiki/Experiment
+
+https://web.archive.org/web/20120603082327/http://openbookproject.net/electricCircuits/Exper/index.html
+
+https://commons.wikimedia.org/wiki/Category:Experiments
+
+https://plato.stanford.edu/entries/physics-experiment/
+
+https://www.thoughtco.com/what-is-an-experiment-607970
+
+## Whats a Musical Experiment
+https://en.wikipedia.org/wiki/Experimental_music
+
+https://curlie.org/Arts/Music/Styles/E/Experimental
+
+https://blog.reverbnation.com/2019/02/07/what-music-experimentation-means/
+
+https://www.masterclass.com/articles/experimental-music-guide
+
+https://www.musicindustryhowto.com/what-is-experimental-music/
+
+## Sound-Effects
+https://mixkit.co/free-sound-effects/
+
+https://freesound.org/
+
+https://artlist.io/sfx
+
+https://www.epidemicsound.com/sound-effects/
+
+https://www.soundsnap.com/
+
+## Playback Speeds
+https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk
+
+https://www.chip.de/downloads/Video-Speed-Controller-fuer-Google-Chrome_116252960.html
+
+https://addons.mozilla.org/de/firefox/addon/videospeed/
+
+https://apps.apple.com/de/app/video-speed-controller/id1588368612
+
+https://clideo.com/de/change-video-speed
+
 Whats a Octave
 SuperCollider Synths
 SuperCollider Ugens
